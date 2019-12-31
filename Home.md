@@ -5,6 +5,6 @@ Rhubarb is a WebSocket library for multiplayer HTML5 games that relies on binary
 Rhubarb is intially designed to be used within the [ROYGBIV engine](https://github.com/oguzeroglu/ROYGBIV), however can be used outside of ROYGBIV as well.
 
 ## Index of this wiki
-* Getting started
+* [Getting started](https://github.com/oguzeroglu/Rhubarb/wiki/Getting-started)
 * API reference
 * An example game with Rhubarb
