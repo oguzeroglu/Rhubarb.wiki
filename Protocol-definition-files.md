@@ -18,7 +18,7 @@ In this protocol definition file we define only one protocol called **protocol1*
 Rhubarb uses Float32Array to store and send data. Therefore numerical data should not exceed 4 bytes.
 
 ## Note 2
-Rhubarb supports these characters as string parameter values:
+Rhubarb supports these characters for its string parameter values:
 ```javascript
 var supportedChars = [
   "!", "\"", "#", "$", "%", "&", "\'", "(", ")", "*", "+", ",", "-", ".", "/",
