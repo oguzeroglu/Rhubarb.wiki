@@ -6,4 +6,4 @@ Rhubarb is intially designed to be used within the [ROYGBIV engine](https://gith
 
 ## Index of this wiki
 * [Getting started](https://github.com/oguzeroglu/Rhubarb/wiki/Getting-started)
-* An example game with Rhubarb
+* API reference
