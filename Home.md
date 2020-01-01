@@ -8,3 +8,4 @@ Rhubarb is intially designed to be used within the [ROYGBIV engine](https://gith
 * [Getting started](https://github.com/oguzeroglu/Rhubarb/wiki/Getting-started)
 * [API reference](https://github.com/oguzeroglu/Rhubarb/wiki/API-reference)
 * [Protocol definition files](https://github.com/oguzeroglu/Rhubarb/wiki/Protocol-definition-files)
+* [Demos and how to start them](https://github.com/oguzeroglu/Rhubarb/wiki/Demos-and-how-to-start-them)
